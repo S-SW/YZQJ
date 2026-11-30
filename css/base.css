@@ -1,0 +1,57 @@
+/* ============ 基础：色板、字体、版式 ============ */
+:root {
+  --ink: #05060a;
+  --ink-2: #0c0e12;
+  --paper: #ece3ce;
+  --paper-dim: #b9ab90;
+  --paper-mute: #837a6a;
+  --warm: #f2bc7c;
+  --warm-deep: #d9803f;
+  --ember: #dd6a3c;
+  --cinnabar: #a8332a;
+  --jade: #6f9c90;
+  --line: rgba(212, 184, 146, .18);
+
+  --kaiti: "KaiTi", "STKaiti", "Kaiti SC", "楷体", "SimSun", serif;
+  --songti: "Songti SC", "STSong", "SimSun", "宋体", "Noto Serif CJK SC", serif;
+  --sans: -apple-system, "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", sans-serif;
+}
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #05060a;
+  color: var(--paper);
+  font-family: var(--songti);
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+#app, .game {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  -webkit-appearance: none;
+}
+
+img { -webkit-user-drag: none; user-select: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+/* 竖排小字 */
+.vtext {
+  writing-mode: vertical-rl;
+  letter-spacing: .18em;
+}
